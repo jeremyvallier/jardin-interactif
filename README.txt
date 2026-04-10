@@ -6,4 +6,4 @@ CSS : jardin -> flex row, h500px, l350px, vert foncé.
       plante Etat3 -> rouge, x= 100px
       panier -> marron.
 
-Javascript :
+Javascript : m
