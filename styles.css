@@ -3,18 +3,27 @@
   padding: 0;border:dotted 1px black;
 }
 .jardin {
+    position: relative;
     background: SeaGreen;
     display: flex;
+    justify-content: space-around;
+    align-items: center;
     width: 500px;
     height: 350px;
 }
 
 .stockage {
+    position: absolute;
+    right: 5%;
+    bottom: 0;
     background: FireBrick;
+    width: 45%;
+    height: 25%;
 }
 
 .plante {
-    flex: 1;
+    width: 12%;
+    height: 40%;
 }
 
 .plante .plantation {
