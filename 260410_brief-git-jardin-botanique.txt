@@ -1,0 +1,45 @@
+Vous allez travailler en binôme pour créer un petit jardin interactif en page web.
+
+Le but est de :
+
+collaborer avec Git
+travailler chacun sur une partie différente
+fusionner votre travail correctement
+gérer un conflit
+
+Organisation
+
+Vous travaillez à 2 :
+
+Élève A → Interface (visuel)
+Élève B → Logique (comportement)
+
+⚠️ Vous ne devez pas travailler sur la même partie au début
+
+Fonctionnalités attendues
+
+Votre application doit permettre de :
+
+Créer un jardin
+Une zone visible représentant un jardin
+Cette zone doit pouvoir contenir plusieurs éléments
+Planter
+Ajouter des plantes dans le jardin
+Chaque plante doit apparaître visuellement
+Arroser
+Une action qui modifie les plantes
+Exemple : une plante pousse, change d’apparence ou fleurit
+Interaction
+L’utilisateur doit pouvoir interagir avec le jardin (boutons ou actions)
+
+Vous devez :
+Un des deux crée le repo, l'autre le clone
+travailler chacun sur votre partie
+enregistrer régulièrement votre travail
+récupérer le travail de votre binôme
+intégrer les deux parties ensemble
+
+vous devez réunir votre travail dans une version finale commune
+le mettre sur GitPage
+
+Restez simple :)
