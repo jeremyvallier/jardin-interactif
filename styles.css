@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;border:dotted 1px black;
+}
+.jardin {
+    background: SeaGreen;
+    display: flex;
+    width: 500px;
+    height: 350px;
+}
+
+.stockage {
+    background: FireBrick;
+}
+
+.plante {
+    flex: 1;
+}
+
+.plante .plantation {
+    background: DarkSeaGreen;
+}
+
+.plante .arrosage {
+    background: LightSeaGreen;
+}
+
+.plante .recolte {
+    background: Teal;
+}
